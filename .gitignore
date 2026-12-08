@@ -1,0 +1,19 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Dependências (caso o projeto cresça)
+node_modules/
+package-lock.json
+
+# Build e temporários
+dist/
+build/
+*.log
+.env
+.env.*
